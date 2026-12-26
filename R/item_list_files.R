@@ -66,7 +66,9 @@ item_list_files = function(sb_id, recursive = FALSE, fetch_cloud_urls = TRUE, ..
 			
 			while (i <= length(children)) {
 
-				next_children <- item_list_children(children[[i]])
+				# the default limit of 20 would leave out files; 1000 is the
+				# largest page ScienceBase returns
+				next_children <- item_list_children(children[[i]], limit = 1000)
 
 				children <- c(children, next_children)
 				

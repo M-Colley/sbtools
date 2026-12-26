@@ -1,5 +1,6 @@
 # version 1.4.2
 
+- `item_list_files(recursive = TRUE)` lists the files of up to 1000 child items of each item, not only the first 20. #344
 - sbtools will be retired when the current ScienceBase API is. A startup message says so and links to the [ScienceBase modernization FAQs](https://www.usgs.gov/sciencebase-instructions-and-documentation/sciencebase-modernization-faqs).
 - removed all examples that were wrapped in `\donttest`. They call ScienceBase and fail when it refuses the request.
 
